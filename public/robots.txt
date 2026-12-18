@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://personal-portfolio-sigma-jet-31.vercel.app/sitemap.xml
+Sitemap: https://dentonwest-promise.vercel.app/sitemap.xml
